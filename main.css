@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap');
+
+.Zorb {
+width: 150px;
+height: auto; 
+}
+
+.Poga h1{
+font-family: "Chakra Petch", sans-serif;
+font-weight: 700;
+font-style: normal;
+}
+
+.Poga h2{
+font-family: "Chakra Petch", sans-serif;
+font-weight: 400;
+font-style: normal;
+}
+
+body {
+background-color: #000000;
+color: #ffffff;
+}
+
+
+.header {
+background-color: #0d0d0d;
+color: #ffffff;
+text-align: center;
+
+}
+
+h1, h2 {
+color: #2bdb6b;
+text-shadow:
+0 0 5px rgba(255, 255, 255, 0.7),
+0 0 10px #2bdb6b,
+0 0 20px #39a78e,
+0 0 40px #39a78e,
+0 0 60px #39a78e;
+}

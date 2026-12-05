@@ -1,0 +1,141 @@
+.Poga_navigacija {
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 0;
+    background: #0d0d0d;
+    border-radius: 10px;
+}
+
+.Poga_navigacija::before {
+    content: '';
+    background: linear-gradient(45deg, #2bdb6b, #39a78e, #00ffd5, #2bdb6b, #ffffff, #39a78e, #2bdb6b);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(60px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing 20s linear infinite;
+    opacity: 1;
+    border-radius: 10px;
+}
+
+.Poga_navigacija::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    background: #0d0d0d;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+.Poga {
+    min-width: 20px;
+    height: 100px;
+    padding: 0 25px;
+    border: none;
+    outline: none;
+    color: #2bdb6b;
+    background: #0d0d0d;
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.Poga:before {
+    content: '';
+    background: linear-gradient(
+        45deg, 
+        #2bdb6b, 
+        #39a78e, 
+        #00ffd5, 
+        #2bdb6b, 
+        #ffffff, 
+        #39a78e, 
+        #2bdb6b
+    );
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(6px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing 20s linear infinite;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    border-radius: 10px;
+}
+
+.Poga:after {
+    z-index: -1;
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #0d0d0d;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+    transition: background 0.2s ease-in-out;
+}
+
+.Poga:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8), 0 0 15px #2bdb6b;
+}
+
+.Poga:hover:before {
+    opacity: 1;
+}
+
+.Poga:active {
+    color: #000000;
+    text-shadow: none;
+}
+
+.Poga:active:after {
+    background: transparent;
+}
+
+.Poga h1, .Poga h2 {
+    margin: 0;
+    font-size: inherit;
+    font-family: inherit;
+    color: inherit;
+    text-shadow: inherit;
+}
+
+@keyframes glowing {
+    0% { background-position: 0 0; }
+    50% { background-position: 400% 0; }
+    100% { background-position: 0 0; }
+}
