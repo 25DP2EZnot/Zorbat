@@ -22,12 +22,11 @@ background-color: #000000;
 color: #ffffff;
 }
 
-
 .header {
 background-color: #0d0d0d;
 color: #ffffff;
 text-align: center;
-
+z-index: 0;
 }
 
 h1, h2 {
@@ -38,4 +37,17 @@ text-shadow:
 0 0 20px #39a78e,
 0 0 40px #39a78e,
 0 0 60px #39a78e;
+}
+
+main {
+    display: none;
+}
+
+main.active {
+    display: block;
+}
+
+.Poga_navigacija .Poga {
+    cursor: pointer;
+    user-select: none;
 }

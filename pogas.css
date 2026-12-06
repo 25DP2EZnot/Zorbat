@@ -45,9 +45,9 @@
 
 
 .Poga {
-    min-width: 20px;
-    height: 100px;
-    padding: 0 25px;
+    width: fit-content;
+    height: fit-content;
+    padding: 15px 25px;
     border: none;
     outline: none;
     color: #2bdb6b;
